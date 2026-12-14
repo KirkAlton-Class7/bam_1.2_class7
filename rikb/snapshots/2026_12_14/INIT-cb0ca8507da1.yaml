@@ -1,0 +1,7 @@
+execution_id: INIT-cb0ca8507da1
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:03+00:00"
+commit: 0510054493e9eb327a7e3e40e2f209ae8703de4e
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/bam_1.2_class7
+observations: KirkAlton-Class7/bam_1.2_class7 contains 3 tracked paths in the analyzed source tree. The largest recognized file groups are PNG (2 .png files), shell (1 .sh files).

@@ -1,0 +1,11 @@
+revision: 0510054493e9eb327a7e3e40e2f209ae8703de4e
+total: 3
+root_landmarks: []
+file_groups:
+  - extension: .png
+    count: 2
+    kind: PNG
+  - extension: .sh
+    count: 1
+    kind: shell
+reproduce: git ls-tree -r --name-only <revision>
